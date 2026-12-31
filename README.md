@@ -1,4 +1,4 @@
-﻿# Indian Traffic Signal Detection using RF-DETR Nano and YOLO26 Nano
+﻿# Indian Traffic Sign Detection using RF-DETR Nano and YOLO26 Nano
 
 Roadview detects 78 classes of Indian road signs and traffic lights in camera feeds, videos, and images. The desktop app displays confidence scores and plays spoken alerts offline.
 
@@ -34,8 +34,8 @@ Peak validation scores on **1,399 images**, selected by mAP@0.50–0.95. This me
 Install Git and Python 3.11. Open PowerShell and run the following commands.
 
 ```powershell
-git clone https://github.com/Popmaster99/Indian-Traffic-Signal-Detection.git
-cd Indian-Traffic-Signal-Detection
+git clone https://github.com/Popmaster99/Indian-Traffic-Sign-Detection.git
+cd Indian-Traffic-Sign-Detection
 py -3.11 -m venv .venv
 $py = ".\.venv\Scripts\python.exe"
 & $py -m pip install --upgrade pip

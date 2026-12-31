@@ -10,7 +10,7 @@ from PySide6.QtGui import QColor, QImage, QPainter, QPen, QFont, QPolygonF, QIco
 from PySide6.QtWidgets import (QApplication, QWidget, QLabel, QComboBox, QPushButton,
                                QHBoxLayout, QVBoxLayout, QSlider, QFileDialog, QFrame)
 
-TITLE = "Indian Traffic Signal Detection using RF-DETR Nano and YOLO26 Nano"
+TITLE = "Indian Traffic Sign Detection using RF-DETR Nano and YOLO26 Nano"
 WHITE = "#ffffff"
 CENTER = Qt.AlignmentFlag.AlignCenter
 STYLE = """
