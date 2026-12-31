@@ -1,0 +1,11 @@
+ultralytics==8.4.267
+rfdetr[train]==1.14.2
+opencv-python
+PyYAML
+Pillow
+requests
+psutil
+sounddevice>=0.5
+soundfile>=0.12
+scipy
+PySide6-Essentials>=6.6
